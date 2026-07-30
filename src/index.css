@@ -1,0 +1,273 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand: #d33302;
+    --ink: #0a0a0a;
+  }
+
+  * {
+    @apply border-steel-200;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+    /* Face semi-condensada pede um respiro extra no corpo de texto */
+    letter-spacing: 0.006em;
+    /* Trava de segurança: nenhum elemento pode gerar rolagem horizontal */
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-brand text-white;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold;
+    /* A Metroflex/Encode já é estreita: tracking negativo forte fecha demais */
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* scroll-mt compensa a navbar flutuante: sem isso o título de cada seção
+     fica escondido atrás dela ao navegar pelos links de âncora. */
+  .section {
+    @apply relative scroll-mt-28 overflow-hidden py-20 md:py-28;
+  }
+
+  .section-dark {
+    @apply bg-ink text-white;
+  }
+
+  .section-light {
+    @apply bg-white text-ink;
+  }
+
+  /*
+   * Transição curva entre seções. Só as seções escuras recebem raio: como o
+   * fundo da página é branco, o canto arredondado revela o branco por baixo e
+   * desenha a curva. Arredondar as duas lados criaria um vão em forma de lente.
+   */
+  .curve-t {
+    @apply rounded-t-[2rem] sm:rounded-t-[3rem] lg:rounded-t-[4.5rem];
+  }
+
+  .curve-b {
+    @apply rounded-b-[2rem] sm:rounded-b-[3rem] lg:rounded-b-[4.5rem];
+  }
+
+  /* ---------- Badge de rótulo de seção ---------- */
+
+  /*
+   * min-h mantém a mesma altura com ou sem ícone dentro da pílula.
+   * O padding direito desconta o tracking: sem isso, o vão que sobra depois
+   * da última letra joga o texto opticamente para a esquerda.
+   * Escala menor no celular, onde a pílula ocupava largura demais.
+   */
+  .eyebrow {
+    @apply inline-flex min-h-7 items-center gap-1.5 rounded-full border py-1.5 pl-3.5 pr-[calc(0.875rem-0.14em)] text-[10px] font-bold uppercase leading-none tracking-[0.14em];
+    @apply sm:min-h-8 sm:gap-2 sm:py-2 sm:pl-4 sm:pr-[calc(1rem-0.18em)] sm:text-[11px] sm:tracking-[0.18em];
+  }
+
+  /* Sobre fundo escuro */
+  .eyebrow-dark {
+    @apply border-brand/40 bg-brand/10 text-brand-300;
+  }
+
+  /* Sobre fundo branco */
+  .eyebrow-light {
+    @apply border-brand/30 bg-brand/[0.07] text-brand;
+  }
+
+
+  /* O tamanho base vale só até 640px; sm e lg mantêm o desktop como está */
+  .headline {
+    @apply text-[2rem] font-bold uppercase leading-[1.08] sm:text-[2.3rem] sm:leading-[1.1] lg:text-[2.75rem];
+    /* Caixa alta pede tracking levemente positivo, nunca negativo */
+    letter-spacing: 0.006em;
+  }
+
+  /* Um degrau abaixo da .headline para preservar a hierarquia do topo */
+  .section-title {
+    @apply text-[1.5rem] font-bold leading-[1.15] sm:text-[1.85rem] lg:text-[2.15rem];
+    letter-spacing: -0.01em;
+  }
+
+  /* Malha de anéis do cronotacógrafo — assinatura visual da marca */
+  .ring-mesh {
+    background-image: radial-gradient(
+      circle at center,
+      transparent 46%,
+      currentColor 46.5%,
+      currentColor 47.5%,
+      transparent 48%
+    );
+    background-size: 148px 148px;
+  }
+
+  .hairline-dark {
+    @apply border border-white/10;
+  }
+
+  .hairline-light {
+    @apply border border-steel-200;
+  }
+
+  /* ---------- Palavra de destaque com brilho ---------- */
+
+  .text-shine {
+    --shine-base: #e8511c;
+    --shine-hi: #ffdfd0;
+    color: var(--shine-base);
+    background-image: linear-gradient(
+      100deg,
+      var(--shine-base) 0%,
+      var(--shine-base) 42%,
+      var(--shine-hi) 50%,
+      var(--shine-base) 58%,
+      var(--shine-base) 100%
+    );
+    /*
+     * O gradiente precisa cobrir a caixa em TODO o ciclo: com background-size
+     * acima de 100%, apenas posições entre 0% e 100% garantem cobertura total.
+     * Fora desse intervalo sobra área sem pintura e o texto some.
+     */
+    background-size: 250% 100%;
+    background-position: 0% center;
+    background-repeat: no-repeat;
+    /* Cada fragmento de linha recebe seu próprio gradiente ao quebrar linha */
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    animation: text-shine 5s ease-in-out infinite;
+  }
+
+  /* Sobre fundo branco o vermelho puro da marca sustenta o contraste */
+  .text-shine-light {
+    --shine-base: #d33302;
+    --shine-hi: #f79263;
+  }
+
+  /*
+   * O texto só fica transparente onde o recorte no glifo funciona. Sem isso,
+   * um navegador sem suporte renderizaria a palavra invisível.
+   */
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .text-shine {
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+
+  /* ---------- Varredura de luz nos botões ---------- */
+
+  .btn-shimmer {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .btn-shimmer::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: 0;
+    width: 55%;
+    pointer-events: none;
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgb(255 255 255 / 0.45) 50%,
+      transparent 100%
+    );
+    transform: translateX(-160%) skewX(-18deg);
+    animation: btn-shimmer 3.8s ease-in-out infinite;
+  }
+
+  /* Botões vazados: varredura mais discreta, já que o fundo é transparente */
+  .btn-shimmer-soft::after {
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgb(255 255 255 / 0.16) 50%,
+      transparent 100%
+    );
+  }
+
+  /* Botão claro: a varredura precisa ser escura para aparecer */
+  .btn-shimmer-dark::after {
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgb(20 20 23 / 0.13) 50%,
+      transparent 100%
+    );
+  }
+}
+
+/* Varre de uma ponta à outra e descansa — sempre dentro de 0%..100% */
+@keyframes text-shine {
+  0%,
+  12% {
+    background-position: 100% center;
+  }
+  58%,
+  100% {
+    background-position: 0% center;
+  }
+}
+
+@keyframes btn-shimmer {
+  0% {
+    transform: translateX(-160%) skewX(-18deg);
+  }
+  55%,
+  100% {
+    transform: translateX(320%) skewX(-18deg);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .paused {
+    animation-play-state: paused;
+  }
+}

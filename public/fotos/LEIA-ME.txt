@@ -1,0 +1,28 @@
+FOTOS REAIS DA DELSERVICE
+=========================
+
+Salve os arquivos nesta pasta com EXATAMENTE estes nomes. O site já aponta
+para eles; nenhuma alteração de código é necessária.
+
+  estrutura-interna.jpg
+    Foto do galpão por dentro (cavalos mecânicos, van escolar, fossos de
+    ensaio demarcados no piso).
+    Aparece em: seção "A Delservice", ao lado da linha do tempo.
+
+  fachada.jpg
+    Foto da fachada com o letreiro DELService acima do portão.
+    Aparece em: seção "Atendimento", acima do mapa.
+
+Recomendações
+-------------
+- Formato .jpg (ou troque a extensão no componente, se preferir .webp).
+- Proporção próxima de 4:3 — o corte é automático, mas nessa proporção
+  nada importante é perdido.
+- Largura entre 1200 e 1600 px é suficiente. Acima disso só pesa o
+  carregamento sem ganho visível.
+- Mantenha abaixo de 400 KB por foto. Se estiverem maiores, comprima em
+  squoosh.app antes de salvar.
+
+Enquanto os arquivos não existirem, o site mostra um painel neutro com o
+anel da marca no lugar — o layout não quebra e não aparece ícone de imagem
+quebrada.
