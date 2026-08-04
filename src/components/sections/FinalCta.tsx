@@ -30,7 +30,7 @@ export function FinalCta() {
             </div>
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-32 -top-32 size-96 rounded-full bg-brand/20 blur-[130px]"
+              className="glow glow-brand pointer-events-none absolute -right-32 -top-32 size-96"
             />
 
             <div className="relative mx-auto max-w-2xl">

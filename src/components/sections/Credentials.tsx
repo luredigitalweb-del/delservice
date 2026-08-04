@@ -125,7 +125,7 @@ export function Credentials() {
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-20 -top-24 size-72 rounded-full bg-brand/20 blur-[110px]"
+              className="glow glow-brand pointer-events-none absolute -right-20 -top-24 size-72"
             />
 
             {/* Anel ao lado do texto mantém a altura baixa; o grupo inteiro

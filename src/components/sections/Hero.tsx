@@ -67,7 +67,7 @@ export function Hero() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 top-1/2 -z-10 size-[460px] -translate-y-1/2 rounded-full bg-brand/20 blur-[150px]"
+        className="glow glow-brand pointer-events-none absolute -right-32 top-1/2 -z-10 size-[460px] -translate-y-1/2"
       />
 
       {/*
@@ -95,7 +95,7 @@ export function Hero() {
         {/* Centralizado no celular; a partir de 640px volta ao alinhamento
             à esquerda, que é como a versão desktop já estava aprovada. */}
         <div className="max-w-3xl text-center sm:text-left">
-          <span className="eyebrow eyebrow-dark animate-hero-rise backdrop-blur-sm [animation-delay:80ms]">
+          <span className="eyebrow eyebrow-dark animate-hero-rise [animation-delay:80ms] sm:backdrop-blur-sm">
             <ShieldCheck className="size-4" />
             PAC · Posto Autorizado desde {site.pacYear}
           </span>

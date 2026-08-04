@@ -25,8 +25,27 @@ export function InstagramPhone({ className }: { className?: string }) {
   const scroller = useRef<HTMLDivElement>(null);
   const [autoplay, setAutoplay] = useState(true);
   const [hovered, setHovered] = useState(false);
+  const [visible, setVisible] = useState(false);
 
-  const running = autoplay && !hovered;
+  const running = autoplay && !hovered && visible;
+
+  /*
+   * Sem isto o laço de animação seguia rodando com a seção fora da tela,
+   * gastando quadro a cada 16ms durante a página inteira. Em celular isso
+   * disputa diretamente com a rolagem e é sentido como travamento.
+   */
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setVisible(entry.isIntersecting),
+      { rootMargin: "200px" },
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const el = scroller.current;
@@ -90,12 +109,16 @@ export function InstagramPhone({ className }: { className?: string }) {
                 onPointerLeave={() => setHovered(false)}
                 className="no-scrollbar h-full overflow-y-auto overscroll-contain"
               >
+                {/* width/height reservam o espaço antes do download: sem isso
+                    o scrollHeight usado pela rolagem automática nasce errado */}
                 <img
                   src="/instagram/perfil-1.jpg"
                   alt={`Perfil ${site.instagram} no Instagram: cabeçalho, biografia, destaques e primeiras publicações`}
+                  width={640}
+                  height={1316}
                   loading="lazy"
                   decoding="async"
-                  className="block w-full"
+                  className="block h-auto w-full"
                 />
 
                 {/* Continuação da grade, sem repetir cabeçalho e abas */}
@@ -103,10 +126,12 @@ export function InstagramPhone({ className }: { className?: string }) {
                   <img
                     src="/instagram/perfil-2.jpg"
                     alt={`Publicações do perfil ${site.instagram}`}
+                    width={640}
+                    height={1386}
                     loading="lazy"
                     decoding="async"
                     style={{ marginTop: `-${CROP_TOP}` }}
-                    className="block w-full"
+                    className="block h-auto w-full"
                   />
                 </div>
               </div>

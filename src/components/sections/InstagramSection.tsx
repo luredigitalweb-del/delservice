@@ -77,7 +77,7 @@ export function InstagramSection() {
     <section id="instagram" className="section section-dark curve-t curve-b">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-40 top-1/3 size-[460px] rounded-full bg-brand/15 blur-[140px]"
+        className="glow glow-brand pointer-events-none absolute -left-40 top-1/3 size-[460px]"
       />
 
       <div className="container relative">

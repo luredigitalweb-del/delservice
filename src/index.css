@@ -59,6 +59,36 @@
      fica escondido atrás dela ao navegar pelos links de âncora. */
   .section {
     @apply relative scroll-mt-28 overflow-hidden py-20 md:py-28;
+    /*
+     * Fora da viewport o navegador pula layout, estilo e pintura da seção.
+     * É o maior ganho de fluidez numa página longa em celular.
+     * O `auto` do contain-intrinsic-size faz o navegador memorizar a altura
+     * real depois da primeira exibição, evitando salto na barra de rolagem.
+     */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+
+  /*
+   * Brilho da marca por gradiente, no lugar de `filter: blur()`.
+   * Um blur de 150px obriga a GPU a refazer o desfoque a cada quadro em que
+   * algo se move por cima — é a causa nº 1 de travamento em celular.
+   * O gradiente tem custo praticamente zero e resultado visual equivalente.
+   */
+  .glow {
+    background-image: radial-gradient(
+      closest-side,
+      var(--glow-color, rgb(211 51 2 / 0.28)),
+      transparent
+    );
+  }
+
+  .glow-brand {
+    --glow-color: rgb(211 51 2 / 0.3);
+  }
+
+  .glow-white {
+    --glow-color: rgb(255 255 255 / 0.08);
   }
 
   .section-dark {
@@ -232,6 +262,24 @@
 }
 
 /* Varre de uma ponta à outra e descansa — sempre dentro de 0%..100% */
+/*
+ * No celular as animações puramente decorativas saem. Todas repintam sem
+ * parar, e num aparelho modesto isso disputa quadro a quadro com a rolagem.
+ * O elemento continua visível — só deixa de se mover.
+ */
+@media (max-width: 639px) {
+  .btn-shimmer::after {
+    display: none;
+  }
+
+  .text-shine,
+  .animate-ring-spin,
+  .animate-pulse-ring,
+  .animate-hero-fade {
+    animation: none;
+  }
+}
+
 @keyframes text-shine {
   0%,
   12% {

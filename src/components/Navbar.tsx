@@ -41,7 +41,10 @@ export function Navbar() {
           "pointer-events-auto mx-auto flex w-full max-w-6xl items-center justify-between gap-4 rounded-full border px-4 py-2.5 transition-all duration-300 sm:px-5",
           scrolled
             ? "border-steel-200 bg-white shadow-float"
-            : "border-steel-200/80 bg-white/95 backdrop-blur-xl",
+            /* backdrop-blur só a partir de 640px: a navbar fica sempre visível
+               e o desfoque de fundo se refaz a cada quadro de rolagem, o que
+               pesa demais em celular. Abaixo disso vai fundo sólido. */
+            : "border-steel-200/80 bg-white sm:bg-white/95 sm:backdrop-blur-xl",
         )}
       >
         <a
@@ -95,7 +98,7 @@ export function Navbar() {
       <div
         id="menu-mobile"
         className={cn(
-          "pointer-events-auto mx-auto mt-2 max-w-6xl overflow-hidden rounded-3xl border border-steel-200 bg-white backdrop-blur-xl transition-all duration-300 lg:hidden",
+          "pointer-events-auto mx-auto mt-2 max-w-6xl overflow-hidden rounded-3xl border border-steel-200 bg-white transition-all duration-300 lg:hidden",
           open
             ? "max-h-[520px] opacity-100 shadow-float"
             : "pointer-events-none max-h-0 border-transparent opacity-0",
