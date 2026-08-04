@@ -1,5 +1,6 @@
 import { Clock3, MapPin, Navigation, Phone } from "lucide-react";
 
+import { MapEmbed } from "@/components/MapEmbed";
 import { Photo } from "@/components/Photo";
 import { Reveal } from "@/components/Reveal";
 import { Shine } from "@/components/Shine";
@@ -46,15 +47,7 @@ export function Coverage() {
         {/* ---------- Mapa e fachada, antes de qualquer informação ---------- */}
         <Reveal delay={100}>
           <div className="mt-12 grid gap-5 lg:grid-cols-[1.7fr_1fr]">
-            <div className="min-h-[380px] overflow-hidden rounded-4xl border border-steel-200 bg-steel-100 lg:min-h-[440px]">
-              <iframe
-                title="Localização da Delservice em Osasco"
-                src={site.mapsEmbed}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="size-full min-h-[380px] grayscale-[0.35] contrast-[1.05] lg:min-h-[440px]"
-              />
-            </div>
+            <MapEmbed className="min-h-[340px] lg:min-h-[440px]" />
 
             <Photo
               src="/fotos/fachada.jpg"
