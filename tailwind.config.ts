@@ -31,16 +31,20 @@ export default {
         ],
       },
       colors: {
-        /* Vermelho vivo de destaque — base rgb(232, 18, 27) */
+        /*
+         * Vermelho vivo de destaque — base rgb(232, 0, 15).
+         * Saturação no máximo com a mesma luminosidade da versão anterior:
+         * é o que dá vivacidade sem derrubar o contraste sobre o branco.
+         */
         brand: {
-          DEFAULT: "#E8121B",
+          DEFAULT: "#E8000F",
           50: "#FFF1F1",
-          100: "#FDD6D8",
-          300: "#FB6B72",
-          400: "#F73842",
-          500: "#E8121B",
-          600: "#C00A12",
-          700: "#94070D",
+          100: "#FFD4D6",
+          300: "#FF5C66",
+          400: "#FF1F2B",
+          500: "#E8000F",
+          600: "#C0000C",
+          700: "#940009",
         },
         /*
          * Cinza chumbo do manual da marca — fundo das seções escuras e

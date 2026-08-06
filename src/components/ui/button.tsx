@@ -12,7 +12,7 @@ const buttonVariants = cva(
         /* Mesmo vermelho dos títulos, a pedido do cliente. O tom cheio da
            marca (brand) fica no hover, como estado pressionado. */
         brand:
-          "btn-shimmer bg-brand-400 text-white shadow-[0_12px_30px_-12px_rgba(232,18,27,0.9)] hover:bg-brand hover:-translate-y-0.5 active:translate-y-0",
+          "btn-shimmer bg-brand-400 text-white shadow-[0_12px_30px_-12px_rgba(232,0,15,0.9)] hover:bg-brand hover:-translate-y-0.5 active:translate-y-0",
         dark: "btn-shimmer bg-ink text-white hover:bg-ink-600 hover:-translate-y-0.5 active:translate-y-0",
         light:
           "btn-shimmer btn-shimmer-dark bg-white text-ink hover:bg-steel-100 hover:-translate-y-0.5 active:translate-y-0",
