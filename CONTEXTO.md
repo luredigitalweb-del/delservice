@@ -60,13 +60,13 @@ Extraída do manual da marca que estava na pasta do projeto.
 
 | Token | Valor | Uso |
 | --- | --- | --- |
-| `brand` | `#E01F26` | cor principal, sobre fundo branco |
-| `brand-400` | `#F03B42` | textos e ícones sobre fundo escuro |
-| `brand-300` | `#F86D72` | links e hover no escuro |
+| `brand` | `#e8121b` | cor principal, sobre fundo branco |
+| `brand-400` | `#f73842` | textos e ícones sobre fundo escuro |
+| `brand-300` | `#fb6b72` | links e hover no escuro |
 | `ink` | `#141417` | fundo das seções escuras |
 | `ink-700` | `#1E1F23` | cards dentro das seções escuras |
 
-**Por que dois tons de vermelho:** `#E01F26` sobre fundo escuro dá 3,6:1 de
+**Por que dois tons de vermelho:** `#e8121b` sobre fundo escuro dá 3,6:1 de
 contraste, insuficiente para texto pequeno. As variantes clareadas resolvem
 isso. Sobre fundo branco usa-se sempre a cor cheia.
 

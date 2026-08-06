@@ -71,7 +71,7 @@ function ReviewCard({ review }: { review: Review }) {
       </blockquote>
 
       <figcaption className="mt-5 flex items-center justify-center gap-3 border-t border-steel-200 pt-4 sm:mt-6 sm:justify-start sm:pt-5">
-        <span className="grid size-10 shrink-0 place-items-center rounded-full bg-ink text-sm font-bold text-brand-400">
+        <span className="grid size-10 shrink-0 place-items-center rounded-full bg-ink text-sm font-bold text-brand-300">
           {review.name.charAt(0)}
         </span>
         <div className="min-w-0">
@@ -156,7 +156,7 @@ export function Testimonials() {
 
           <Reveal delay={350} className="h-full">
             <div className="flex h-full flex-col justify-center rounded-3xl bg-ink p-7 text-white">
-              <p className="font-display text-5xl font-bold leading-none text-brand-400 tabular-nums">
+              <p className="font-display text-5xl font-bold leading-none text-brand-300 tabular-nums">
                 <CountUp to={site.monthlyClients} prefix="+" />
               </p>
               <p className="mt-3 text-lg font-semibold">{STATS_LABEL}</p>
@@ -190,7 +190,7 @@ export function Testimonials() {
       {/* ---------- Celular: faixa fixa de atendimentos ---------- */}
       <div className="container sm:hidden">
         <div className="mt-5 flex min-h-[258px] flex-col justify-center rounded-3xl bg-ink px-6 py-7 text-center text-white">
-          <p className="font-display text-5xl font-bold leading-none text-brand-400 tabular-nums">
+          <p className="font-display text-5xl font-bold leading-none text-brand-300 tabular-nums">
             <CountUp to={site.monthlyClients} prefix="+" />
           </p>
           <p className="mt-3 text-lg font-semibold">{STATS_LABEL}</p>

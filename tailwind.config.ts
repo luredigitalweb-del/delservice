@@ -31,25 +31,29 @@ export default {
         ],
       },
       colors: {
-        /* Vermelho vivo de destaque — base rgb(224, 31, 38) */
+        /* Vermelho vivo de destaque — base rgb(232, 18, 27) */
         brand: {
-          DEFAULT: "#E01F26",
-          50: "#FEF2F2",
-          100: "#FBD8D9",
-          300: "#F86D72",
-          400: "#F03B42",
-          500: "#E01F26",
-          600: "#B8161C",
-          700: "#8E1015",
+          DEFAULT: "#E8121B",
+          50: "#FFF1F1",
+          100: "#FDD6D8",
+          300: "#FB6B72",
+          400: "#F73842",
+          500: "#E8121B",
+          600: "#C00A12",
+          700: "#94070D",
         },
-        /* Grafite escuro — fundo das seções escuras e superfícies elevadas */
+        /*
+         * Cinza chumbo do manual da marca — fundo das seções escuras e
+         * superfícies elevadas. Substituiu o grafite quase preto: a
+         * identidade da Delservice aponta para cinza, não para preto.
+         */
         ink: {
-          DEFAULT: "#141417",
-          900: "#141417",
-          800: "#18191D",
-          700: "#1E1F23",
-          600: "#26272C",
-          500: "#34353B",
+          DEFAULT: "#2A2B30",
+          900: "#2A2B30",
+          800: "#2F3035",
+          700: "#35363C",
+          600: "#3D3E45",
+          500: "#4B4C55",
         },
         steel: {
           100: "#F4F4F5",

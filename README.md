@@ -48,7 +48,7 @@ src/
 ## Design
 
 - Seções alternando fundo **preto** e **branco**, com detalhes no **vermelho
-  vivo** (`#E01F26`) e escala de **cinza**.
+  vivo** (`#e8121b`) e escala de **cinza**.
 - Padrão de anéis do cronotacógrafo (`.ring-mesh`) como assinatura visual,
   retirado do manual da marca.
 - Tipografia **Encode Sans Semi Condensed**, substituta livre da **Metroflex

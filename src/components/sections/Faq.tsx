@@ -53,7 +53,7 @@ export function Faq() {
               href={whatsappLink("Tenho uma dúvida sobre cronotacógrafo.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex text-sm font-semibold text-brand-400 underline-offset-4 hover:underline"
+              className="mt-6 inline-flex text-sm font-semibold text-brand-300 underline-offset-4 hover:underline"
             >
               Tirar dúvida agora
             </a>

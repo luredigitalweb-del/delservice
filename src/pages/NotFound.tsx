@@ -5,7 +5,7 @@ const NotFound = () => (
   <main className="grid min-h-screen place-items-center bg-ink px-6 text-center">
     <div>
       <Logo className="justify-center" />
-      <p className="mt-10 font-display text-7xl font-bold text-brand-400">404</p>
+      <p className="mt-10 font-display text-7xl font-bold text-brand-300">404</p>
       <h1 className="mt-3 text-2xl font-bold text-white">
         Página não encontrada
       </h1>

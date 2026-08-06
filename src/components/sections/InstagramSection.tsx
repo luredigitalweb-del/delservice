@@ -122,7 +122,7 @@ export function InstagramSection() {
                   key={point.title}
                   className="flex items-start gap-4 border-t border-white/10 py-5 last:border-b"
                 >
-                  <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-brand-400">
+                  <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-brand-300">
                     <point.icon className="size-[18px]" />
                   </span>
                   <div>

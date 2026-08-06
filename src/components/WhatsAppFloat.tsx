@@ -29,7 +29,7 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Falar com a Delservice no WhatsApp"
       className={cn(
-        "fixed bottom-5 right-4 z-50 grid size-14 place-items-center rounded-full bg-brand text-white shadow-[0_16px_40px_-12px_rgba(224,31,38,0.95)] transition-all duration-300 hover:bg-brand-600 sm:bottom-7 sm:right-7",
+        "fixed bottom-5 right-4 z-50 grid size-14 place-items-center rounded-full bg-brand text-white shadow-[0_16px_40px_-12px_rgba(232,18,27,0.95)] transition-all duration-300 hover:bg-brand-600 sm:bottom-7 sm:right-7",
         visible
           ? "translate-y-0 scale-100 opacity-100"
           : "pointer-events-none translate-y-4 scale-90 opacity-0",

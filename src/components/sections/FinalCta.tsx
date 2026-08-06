@@ -99,7 +99,7 @@ export function FinalCta() {
                   href={site.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-steel-300 underline-offset-4 transition-colors hover:text-brand-400 hover:underline sm:hidden"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-steel-300 underline-offset-4 transition-colors hover:text-brand-300 hover:underline sm:hidden"
                 >
                   <Navigation className="size-4" />
                   Ver no mapa
@@ -109,7 +109,7 @@ export function FinalCta() {
                   href={site.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-steel-300 transition-colors hover:text-brand-400"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-steel-300 transition-colors hover:text-brand-300"
                 >
                   <Instagram className="size-4" />
                   {site.instagram}

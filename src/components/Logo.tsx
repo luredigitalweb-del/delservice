@@ -35,7 +35,7 @@ export function RingMark({ className, strokeWidth = 3 }: RingProps) {
             transform={`rotate(${angle} 50 50)`}
             strokeWidth={major ? strokeWidth + 0.6 : strokeWidth}
             strokeLinecap="butt"
-            className={major ? "stroke-brand-400" : "stroke-current opacity-60"}
+            className={major ? "stroke-brand-300" : "stroke-current opacity-60"}
           />
         );
       })}
@@ -86,7 +86,7 @@ export function Logo({ tone = "dark", className }: LogoProps) {
       */}
       <span className="relative whitespace-nowrap pl-2 text-[20px] leading-[1.15] tracking-tight">
         {/* Em fundo escuro o vermelho da marca é clareado para manter legibilidade */}
-        <span className={cn("font-black", dark ? "text-brand-400" : "text-brand")}>
+        <span className={cn("font-black", dark ? "text-brand-300" : "text-brand")}>
           DEL
         </span>
         <span className={cn("font-light", dark ? "text-white" : "text-steel-700")}>

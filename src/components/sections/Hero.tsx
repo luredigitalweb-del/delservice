@@ -33,7 +33,7 @@ export function Hero() {
         // items-center: com items-baseline o rótulo pequeno ficava colado na
         // base do número, em vez de centrado com ele.
         <li key={stat.label} className="flex shrink-0 items-center">
-          <span className="font-display text-[1.55rem] font-bold leading-none text-brand-400 tabular-nums sm:text-[1.85rem]">
+          <span className="font-display text-[1.55rem] font-bold leading-none text-brand-300 tabular-nums sm:text-[1.85rem]">
             {stat.value}
           </span>
           <span className="ml-2.5 whitespace-nowrap text-[11px] font-medium uppercase leading-none tracking-[0.14em] text-steel-300">

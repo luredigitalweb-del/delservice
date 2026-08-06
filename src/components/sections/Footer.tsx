@@ -47,9 +47,9 @@ export function Footer() {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-[15px] font-semibold text-white transition-colors hover:text-brand-400"
+              className="inline-flex items-center gap-2.5 text-[15px] font-semibold text-white transition-colors hover:text-brand-300"
             >
-              <Phone className="size-4 shrink-0 text-brand-400" />
+              <Phone className="size-4 shrink-0 text-brand-300" />
               {WHATSAPP_DISPLAY}
             </a>
 
@@ -57,9 +57,9 @@ export function Footer() {
               href={site.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+              className="inline-flex items-center gap-2.5 text-[15px] text-steel-400 transition-colors hover:text-brand-300"
             >
-              <MapPin className="size-4 shrink-0 text-brand-400" />
+              <MapPin className="size-4 shrink-0 text-brand-300" />
               {site.address.street}
             </a>
 
@@ -67,9 +67,9 @@ export function Footer() {
               href={site.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+              className="inline-flex items-center gap-2.5 text-[15px] text-steel-400 transition-colors hover:text-brand-300"
             >
-              <Instagram className="size-4 shrink-0 text-brand-400" />
+              <Instagram className="size-4 shrink-0 text-brand-300" />
               {site.instagram}
             </a>
           </div>
@@ -95,7 +95,7 @@ export function Footer() {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+                    className="text-[15px] text-steel-400 transition-colors hover:text-brand-300"
                   >
                     {item.label}
                   </a>
@@ -127,9 +127,9 @@ export function Footer() {
                   href={whatsappLink()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-300"
                 >
-                  <Phone className="mt-0.5 size-4 shrink-0 text-brand-400" />
+                  <Phone className="mt-0.5 size-4 shrink-0 text-brand-300" />
                   {WHATSAPP_DISPLAY}
                 </a>
               </li>
@@ -138,9 +138,9 @@ export function Footer() {
                   href={site.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-3 text-[15px] leading-snug text-steel-400 transition-colors hover:text-brand-400"
+                  className="flex items-start gap-3 text-[15px] leading-snug text-steel-400 transition-colors hover:text-brand-300"
                 >
-                  <MapPin className="mt-0.5 size-4 shrink-0 text-brand-400" />
+                  <MapPin className="mt-0.5 size-4 shrink-0 text-brand-300" />
                   <span>
                     {site.address.street}
                     <br />
@@ -154,9 +154,9 @@ export function Footer() {
                   href={site.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-300"
                 >
-                  <Instagram className="mt-0.5 size-4 shrink-0 text-brand-400" />
+                  <Instagram className="mt-0.5 size-4 shrink-0 text-brand-300" />
                   {site.instagram}
                 </a>
               </li>
@@ -165,9 +165,9 @@ export function Footer() {
                   href={site.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-400"
+                  className="flex items-start gap-3 text-[15px] text-steel-400 transition-colors hover:text-brand-300"
                 >
-                  <Globe className="mt-0.5 size-4 shrink-0 text-brand-400" />
+                  <Globe className="mt-0.5 size-4 shrink-0 text-brand-300" />
                   delservice.com.br
                 </a>
               </li>
