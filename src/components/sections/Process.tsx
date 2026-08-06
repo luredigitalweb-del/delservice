@@ -10,8 +10,8 @@ const STEPS = [
   {
     step: "01",
     title: "Contato pelo WhatsApp",
-    short: "Prazo e valor na mesma conversa.",
-    text: "Você informa o tipo de veículo, o equipamento instalado e a situação da certificação. Respondemos com prazo e valor, sem enrolação.",
+    short: "Informe a placa e receba prazo e valor.",
+    text: "Você informa a placa do veículo e nós consultamos o equipamento instalado e a situação da certificação. Respondemos com prazo e valor sem enrolação.",
   },
   {
     step: "02",
