@@ -170,7 +170,7 @@ export function Services() {
                             "grid size-11 shrink-0 place-items-center rounded-xl border transition-colors",
                             isOpen
                               ? "border-brand bg-brand text-white"
-                              : "border-white/10 bg-ink-700 text-brand-300 group-hover:border-brand/60",
+                              : "border-white/10 bg-ink-700 text-brand-400 group-hover:border-brand/60",
                           )}
                         >
                           <service.icon className="size-5" />
@@ -190,7 +190,7 @@ export function Services() {
                         <Plus
                           aria-hidden="true"
                           className={cn(
-                            "size-5 shrink-0 text-brand-300 transition-transform duration-300",
+                            "size-5 shrink-0 text-brand-400 transition-transform duration-300",
                             isOpen && "rotate-45",
                           )}
                         />
@@ -221,7 +221,7 @@ export function Services() {
                             /* Fora do foco quando fechado, para não virar
                                armadilha de teclado */
                             tabIndex={isOpen ? 0 : -1}
-                            className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-300 underline-offset-4 transition-colors hover:text-brand-300 hover:underline"
+                            className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-400 underline-offset-4 transition-colors hover:text-brand-400 hover:underline"
                           >
                             Pedir orçamento no WhatsApp
                             <ArrowUpRight className="size-4" />

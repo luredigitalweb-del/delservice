@@ -21,7 +21,7 @@ function Watermark({ tone = "light" }: { tone?: "light" | "dark" }) {
       <span className="whitespace-nowrap text-[10px] leading-[1.15]">
         <span
           className={
-            tone === "light" ? "font-black text-brand" : "font-black text-brand-300"
+            tone === "light" ? "font-black text-brand" : "font-black text-brand-400"
           }
         >
           DEL
@@ -46,7 +46,7 @@ export function PostArt({ variant }: { variant: PostVariant }) {
         <div className="ring-mesh absolute inset-0 text-white/10" />
         <div className="absolute -left-10 -top-10 size-44 rounded-full bg-brand/30 blur-3xl" />
         <div className="relative flex h-full flex-col justify-center px-6">
-          <p className="text-[9px] font-bold uppercase tracking-[0.28em] text-brand-300">
+          <p className="text-[9px] font-bold uppercase tracking-[0.28em] text-brand-400">
             Autorizado pelo Inmetro
           </p>
           <p className="mt-3 text-[27px] font-black uppercase leading-[0.95] text-white">
@@ -132,7 +132,7 @@ export function PostArt({ variant }: { variant: PostVariant }) {
         <div className="absolute inset-0 bg-gradient-to-br from-brand/25 via-transparent to-transparent" />
         <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">
           <RingMark className="size-24 text-steel-500" strokeWidth={3} />
-          <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.3em] text-brand-300">
+          <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.3em] text-brand-400">
             Posto autorizado
           </p>
           <p className="mt-2 text-[22px] font-black uppercase leading-tight text-white">
@@ -205,7 +205,7 @@ export function PostArt({ variant }: { variant: PostVariant }) {
     <div className="relative aspect-square overflow-hidden bg-ink-800">
       <div className="ring-mesh absolute inset-0 text-white/10" />
       <div className="relative flex h-full flex-col justify-center px-6">
-        <p className="text-[9px] font-bold uppercase tracking-[0.28em] text-brand-300">
+        <p className="text-[9px] font-bold uppercase tracking-[0.28em] text-brand-400">
           Serviço técnico
         </p>
         <p className="mt-3 text-[26px] font-black uppercase leading-[0.95] text-white">

@@ -136,7 +136,7 @@ export function About() {
               <span className="text-lg font-bold text-white sm:text-xl">
                 Estrutura própria de ensaio
               </span>
-              <span className="text-[13px] font-medium uppercase tracking-wider text-brand-300">
+              <span className="text-[13px] font-medium uppercase tracking-wider text-brand-400">
                 Unidade Osasco / SP
               </span>
             </figcaption>

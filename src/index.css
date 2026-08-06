@@ -127,7 +127,7 @@
 
   /* Sobre fundo escuro */
   .eyebrow-dark {
-    @apply border-brand/40 bg-brand/10 text-brand-300;
+    @apply border-brand/40 bg-brand/10 text-brand-400;
   }
 
   /* Sobre fundo branco */

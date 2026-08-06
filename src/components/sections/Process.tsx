@@ -70,7 +70,7 @@ export function Process() {
                     {item.step}
                   </span>
                   {/* Tablet e desktop: numeral grande em marca-d'água */}
-                  <span className="hidden font-display text-5xl font-bold leading-none text-white/15 transition-colors group-hover:text-brand-300/70 sm:block">
+                  <span className="hidden font-display text-5xl font-bold leading-none text-white/15 transition-colors group-hover:text-brand-400/70 sm:block">
                     {item.step}
                   </span>
 

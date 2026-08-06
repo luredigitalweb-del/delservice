@@ -150,7 +150,7 @@ export function InstagramPhone({ className }: { className?: string }) {
         <button
           type="button"
           onClick={() => setAutoplay((v) => !v)}
-          className="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-[13px] font-medium text-steel-300 transition-colors hover:border-brand hover:text-brand-300"
+          className="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-[13px] font-medium text-steel-300 transition-colors hover:border-brand hover:text-brand-400"
         >
           {autoplay ? <Pause className="size-4" /> : <Play className="size-4" />}
           {autoplay ? "Pausar rolagem" : "Retomar rolagem"}
