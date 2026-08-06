@@ -23,7 +23,7 @@ const STEPS = [
     step: "03",
     title: "Ensaio e certificação",
     short: "Verificação na nossa estrutura.",
-    text: "Executamos a verificação em estrutura própria, seguindo os procedimentos exigidos do posto autorizado, com selagem e documentação.",
+    text: "Executamos a verificação em estrutura própria, seguindo os procedimentos exigidos pelo Inmetro, com selagem e documentação.",
   },
   {
     step: "04",
