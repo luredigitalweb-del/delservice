@@ -99,9 +99,7 @@ export function InstagramSection() {
               Acompanhe nossa <Shine>rotina técnica</Shine> de perto
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-center text-lg leading-relaxed text-steel-400 sm:mx-0 sm:text-left">
-              Role o feed ao lado e veja como a Delservice se comunica: informação
-              clara, sem exagero e sempre reforçando o que sustenta o serviço: a
-              autorização do Inmetro.
+              Quem já passou pelo nosso posto volta e indica!
             </p>
           </Reveal>
 
