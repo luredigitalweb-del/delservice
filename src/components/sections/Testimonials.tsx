@@ -39,7 +39,8 @@ const REVIEWS = [
 ];
 
 /* Textos do bloco de atendimentos, usados no celular e no desktop */
-const STATS_LABEL = "atendimentos por mês, em média";
+/* Sem "em média": com o "+" no número, os dois juntos se contradiziam */
+const STATS_LABEL = "atendimentos por mês";
 const STATS_TEXT =
   "Boa parte da nossa agenda vem de indicação e de clientes que renovam a aferição conosco há anos.";
 
@@ -156,7 +157,7 @@ export function Testimonials() {
           <Reveal delay={350} className="h-full">
             <div className="flex h-full flex-col justify-center rounded-3xl bg-ink p-7 text-white">
               <p className="font-display text-5xl font-bold leading-none text-brand-400 tabular-nums">
-                <CountUp to={site.monthlyClients} />
+                <CountUp to={site.monthlyClients} prefix="+" />
               </p>
               <p className="mt-3 text-lg font-semibold">{STATS_LABEL}</p>
               <p className="mt-3 text-[15px] leading-relaxed text-steel-400">
@@ -190,7 +191,7 @@ export function Testimonials() {
       <div className="container sm:hidden">
         <div className="mt-5 flex min-h-[258px] flex-col justify-center rounded-3xl bg-ink px-6 py-7 text-center text-white">
           <p className="font-display text-5xl font-bold leading-none text-brand-400 tabular-nums">
-            <CountUp to={site.monthlyClients} />
+            <CountUp to={site.monthlyClients} prefix="+" />
           </p>
           <p className="mt-3 text-lg font-semibold">{STATS_LABEL}</p>
           <p className="mt-2 text-[15px] leading-relaxed text-steel-400">

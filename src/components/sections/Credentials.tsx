@@ -23,7 +23,7 @@ const PILLARS = [
   },
   {
     icon: Users,
-    title: `${site.monthlyClients} atendimentos por mês`,
+    title: `+ de ${site.monthlyClients} atendimentos por mês`,
     text: "Transportadoras, frotistas, cooperativas, concessionárias, oficinas parceiras e motoristas autônomos.",
   },
 ];

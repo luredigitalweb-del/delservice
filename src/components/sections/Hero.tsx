@@ -11,7 +11,7 @@ export function Hero() {
   const stats = [
     { value: `${years}+`, label: "anos de atuação" },
     { value: site.pacYear, label: "credenciamento PAC" },
-    { value: site.monthlyClients, label: "atendimentos por mês" },
+    { value: `+${site.monthlyClients}`, label: "atendimentos por mês" },
     { value: "100%", label: "foco em cronotacógrafo" },
     { value: "2003", label: "fundação da empresa" },
     { value: "11", label: "cidades atendidas" },

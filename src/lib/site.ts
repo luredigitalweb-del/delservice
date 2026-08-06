@@ -46,7 +46,9 @@ export const site = {
   ],
   foundedYear: 2003,
   pacYear: 2011,
-  monthlyClients: 210,
+  /* Exibido sempre como "+ de 200": o volume varia mês a mês e um número
+     exato ficaria desatualizado sem ninguém perceber. */
+  monthlyClients: 200,
   cities: [
     "Osasco",
     "São Paulo (Zona Oeste)",

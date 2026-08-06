@@ -8,3 +8,6 @@ dist-ssr
 .DS_Store
 *.log
 .vite
+
+# Material de apoio, nao faz parte do site
+*.mp4
