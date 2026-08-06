@@ -31,16 +31,16 @@ export default {
         ],
       },
       colors: {
-        /* Vermelho-alaranjado de destaque — base rgb(211, 51, 2) */
+        /* Vermelho vivo de destaque — base rgb(224, 31, 38) */
         brand: {
-          DEFAULT: "#D33302",
-          50: "#FFF4EF",
-          100: "#FCDCCF",
-          300: "#F5854F",
-          400: "#E8511C",
-          500: "#D33302",
-          600: "#AE2A00",
-          700: "#872100",
+          DEFAULT: "#E01F26",
+          50: "#FEF2F2",
+          100: "#FBD8D9",
+          300: "#F86D72",
+          400: "#F03B42",
+          500: "#E01F26",
+          600: "#B8161C",
+          700: "#8E1015",
         },
         /* Grafite escuro — fundo das seções escuras e superfícies elevadas */
         ink: {

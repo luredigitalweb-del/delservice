@@ -10,7 +10,7 @@ const buttonVariants = cva(
     variants: {
       variant: {
         brand:
-          "btn-shimmer bg-brand text-white shadow-[0_12px_30px_-12px_rgba(211,51,2,0.9)] hover:bg-brand-600 hover:-translate-y-0.5 active:translate-y-0",
+          "btn-shimmer bg-brand text-white shadow-[0_12px_30px_-12px_rgba(224,31,38,0.9)] hover:bg-brand-600 hover:-translate-y-0.5 active:translate-y-0",
         dark: "btn-shimmer bg-ink text-white hover:bg-ink-600 hover:-translate-y-0.5 active:translate-y-0",
         light:
           "btn-shimmer btn-shimmer-dark bg-white text-ink hover:bg-steel-100 hover:-translate-y-0.5 active:translate-y-0",

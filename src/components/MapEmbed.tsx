@@ -56,7 +56,7 @@ export function MapEmbed({ className }: { className?: string }) {
       />
 
       <div className="relative flex h-full min-h-[inherit] flex-col items-center justify-center gap-4 p-7 text-center">
-        <span className="grid size-12 place-items-center rounded-full bg-brand text-white shadow-[0_10px_25px_-10px_rgba(211,51,2,0.9)]">
+        <span className="grid size-12 place-items-center rounded-full bg-brand text-white shadow-[0_10px_25px_-10px_rgba(224,31,38,0.9)]">
           <MapPin className="size-6" />
         </span>
 

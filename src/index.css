@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --brand: #d33302;
+    --brand: #e01f26;
     --ink: #0a0a0a;
   }
 
@@ -78,13 +78,13 @@
   .glow {
     background-image: radial-gradient(
       closest-side,
-      var(--glow-color, rgb(211 51 2 / 0.28)),
+      var(--glow-color, rgb(224 31 38 / 0.28)),
       transparent
     );
   }
 
   .glow-brand {
-    --glow-color: rgb(211 51 2 / 0.3);
+    --glow-color: rgb(224 31 38 / 0.3);
   }
 
   .glow-white {
@@ -172,7 +172,7 @@
   /* ---------- Palavra de destaque com brilho ---------- */
 
   .text-shine {
-    --shine-base: #e8511c;
+    --shine-base: #f03b42;
     --shine-hi: #ffdfd0;
     color: var(--shine-base);
     background-image: linear-gradient(
@@ -199,8 +199,8 @@
 
   /* Sobre fundo branco o vermelho puro da marca sustenta o contraste */
   .text-shine-light {
-    --shine-base: #d33302;
-    --shine-hi: #f79263;
+    --shine-base: #e01f26;
+    --shine-hi: #fa8085;
   }
 
   /*
