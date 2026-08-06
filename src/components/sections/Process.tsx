@@ -16,8 +16,8 @@ const STEPS = [
   {
     step: "02",
     title: "Agendamento",
-    short: "Horário reservado na bancada.",
-    text: "Reservamos o horário na bancada para reduzir o tempo de parada do veículo. Frotas podem agendar vários veículos na mesma janela.",
+    short: "Agendamento com hora marcada.",
+    text: "Realizamos o agendamento do atendimento para reduzir o tempo de parada do veículo. Frotas podem agendar vários veículos na mesma janela.",
   },
   {
     step: "03",
